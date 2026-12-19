@@ -1,2 +1,2 @@
-# electricity-bill-calculator
-My first Python project to calculate electricity consumption cost 
+# transaction_report.py
+My first Python project on Transaction-Report-Generator
